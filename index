@@ -1,0 +1,2291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Route Xtravels — Premium Multi-Axle Volvo Coach Travel from Delhi</title>
+  <meta name="description" content="Book premium multi-axle Volvo sleeper and reclining coaches from Delhi to Jaipur, Manali, and Dharamshala. Enjoy luxury, comfort, and safety with Route X Travels.">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ---------- Core CSS Reset & Design System Variables ---------- */
+    :root {
+      --primary-navy: #051226;
+      --secondary-navy: #0a1e3d;
+      --accent-gold: #F2A900;
+      --accent-gold-hover: #D19200;
+      --accent-orange: #FF7A00;
+      --accent-green: #10B981;
+      --accent-blue: #0077C8;
+      --text-light: #F3F4F6;
+      --text-dim: #9CA3AF;
+      --text-dark: #1F2937;
+      --bg-light: #F9FAFB;
+      --bg-cream: #FAF9F6;
+      --glass-bg: rgba(5, 18, 38, 0.85);
+      --glass-border: rgba(242, 169, 0, 0.15);
+      --card-shadow: 0 10px 30px -10px rgba(5, 18, 38, 0.12);
+      --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.6;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .display-font {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--primary-navy);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition-smooth);
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .eyebrow {
+      font-size: 13px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      font-weight: 600;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    /* ---------- Scroll Reveal Base Animations ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition-smooth);
+    }
+
+    .btn-primary {
+      background: var(--accent-gold);
+      color: var(--primary-navy);
+      box-shadow: 0 4px 15px rgba(242, 169, 0, 0.3);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-gold-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(242, 169, 0, 0.4);
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--glass-border);
+      color: var(--text-light);
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(4px);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+      transform: translateY(-2px);
+    }
+
+    .btn-dark {
+      background: var(--primary-navy);
+      color: white;
+      box-shadow: 0 4px 15px rgba(5, 18, 38, 0.2);
+    }
+
+    .btn-dark:hover {
+      background: var(--secondary-navy);
+      transform: translateY(-2px);
+    }
+
+    /* ---------- Sticky Header & Navigation ---------- */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--glass-border);
+      transition: var(--transition-smooth);
+    }
+
+    header.scrolled {
+      padding: 5px 0;
+      background: rgba(5, 18, 38, 0.96);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .brand img {
+      height: 52px;
+      width: auto;
+      transition: var(--transition-smooth);
+    }
+
+    header.scrolled .brand img {
+      height: 44px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+    }
+
+    nav a {
+      color: var(--text-light);
+      font-size: 15px;
+      font-weight: 500;
+      position: relative;
+      padding: 6px 0;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent-gold);
+      transition: var(--transition-smooth);
+    }
+
+    nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-cta {
+      background: var(--accent-gold);
+      color: var(--primary-navy);
+      padding: 10px 20px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(242, 169, 0, 0.2);
+    }
+
+    .nav-cta:hover {
+      background: var(--accent-gold-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Mobile Hamburger Menu button */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 26px;
+      height: 18px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      z-index: 110;
+    }
+
+    .menu-toggle span {
+      width: 100%;
+      height: 2px;
+      background: var(--text-light);
+      border-radius: 2px;
+      transition: var(--transition-smooth);
+    }
+
+    /* ---------- Mobile Menu Overlay ---------- */
+    .mobile-menu-overlay {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 80%;
+      max-width: 320px;
+      height: 100vh;
+      background: var(--primary-navy);
+      z-index: 99;
+      padding: 100px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+      transition: var(--transition-smooth);
+    }
+
+    .mobile-menu-overlay.active {
+      right: 0;
+    }
+
+    .mobile-menu-overlay ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .mobile-menu-overlay a {
+      color: var(--text-light);
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .mobile-menu-overlay a:hover {
+      color: var(--accent-gold);
+      padding-left: 8px;
+    }
+
+    /* ---------- Hero Section ---------- */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, var(--primary-navy) 20%, var(--secondary-navy) 100%);
+      color: var(--text-light);
+      padding-top: 140px;
+      padding-bottom: 80px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(242, 169, 0, 0.08) 0%, rgba(5, 18, 38, 0) 70%);
+      pointer-events: none;
+      border-radius: 50%;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      color: white;
+      margin: 16px 0 24px;
+      line-height: 1.15;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent-gold);
+      background: linear-gradient(90deg, var(--accent-gold), #FFD54F);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: #BAC2CC;
+      font-size: 17px;
+      max-width: 520px;
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .hero-photo-wrapper {
+      position: relative;
+    }
+
+    .hero-photo {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-photo img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      aspect-ratio: 4/3;
+      transition: transform 0.6s ease;
+    }
+
+    .hero-photo:hover img {
+      transform: scale(1.05);
+    }
+
+    .hero-photo::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 50%, rgba(5, 18, 38, 0.7));
+    }
+
+    .hero-photo-caption {
+      position: absolute;
+      left: 20px;
+      bottom: 20px;
+      z-index: 2;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: white;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-photo-caption::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      background: var(--accent-green);
+      border-radius: 50%;
+      display: inline-block;
+      box-shadow: 0 0 10px var(--accent-green);
+    }
+
+    /* ---------- Dynamic Booking Widget ---------- */
+    .booking-widget {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      max-width: 540px;
+    }
+
+    .booking-widget-title {
+      font-size: 18px;
+      color: white;
+      margin-bottom: 18px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .booking-form {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .booking-field-full {
+      grid-column: span 2;
+    }
+
+    .booking-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .booking-field label {
+      font-size: 12px;
+      color: #BAC2CC;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 500;
+    }
+
+    .booking-field select, .booking-field input {
+      background: rgba(5, 18, 38, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: white;
+      padding: 12px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      transition: var(--transition-smooth);
+    }
+
+    .booking-field select:focus, .booking-field input:focus {
+      border-color: var(--accent-gold);
+      box-shadow: 0 0 0 2px rgba(242, 169, 0, 0.2);
+    }
+
+    .booking-field select option {
+      background: var(--primary-navy);
+      color: white;
+    }
+
+    .booking-btn {
+      grid-column: span 2;
+      margin-top: 10px;
+    }
+
+    /* ---------- Trust Bar ---------- */
+    .trust {
+      background: rgba(5, 18, 38, 0.6);
+      border-top: 1px solid var(--glass-border);
+      border-bottom: 1px solid var(--glass-border);
+      position: relative;
+      z-index: 10;
+    }
+
+    .trust-row {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .trust-item {
+      color: #BAC2CC;
+      font-size: 13.5px;
+      text-align: left;
+      border-left: 1px solid rgba(242, 169, 0, 0.2);
+      padding-left: 20px;
+    }
+
+    .trust-item:first-child {
+      border-left: none;
+      padding-left: 0;
+    }
+
+    .trust-item b {
+      display: block;
+      color: white;
+      font-size: 16px;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    /* ---------- Section Shared ---------- */
+    section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 60px;
+    }
+
+    .section-head-center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-head h2 {
+      font-size: 40px;
+      margin-top: 8px;
+      line-height: 1.25;
+    }
+
+    .section-head p {
+      color: #4B5563;
+      margin-top: 16px;
+      font-size: 16.5px;
+      font-weight: 400;
+    }
+
+    /* ---------- Official Billboard Showcase ---------- */
+    .billboard-section {
+      background: var(--bg-light);
+    }
+
+    .billboard-container {
+      background: var(--primary-navy);
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 25px 60px rgba(5, 18, 38, 0.2);
+      border: 1px solid var(--glass-border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .billboard-glow {
+      position: absolute;
+      top: -30%;
+      left: 10%;
+      width: 80%;
+      height: 100%;
+      background: radial-gradient(circle, rgba(242, 169, 0, 0.15) 0%, rgba(5, 18, 38, 0) 65%);
+      pointer-events: none;
+    }
+
+    .billboard-img-wrap {
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .billboard-img {
+      width: 100%;
+      display: block;
+      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .billboard-img-wrap:hover .billboard-img {
+      transform: scale(1.02);
+    }
+
+    .billboard-overlay {
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      pointer-events: none;
+      box-shadow: inset 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    /* ---------- Popular Routes ---------- */
+    .routes {
+      background: white;
+    }
+
+    .routes-grid-container {
+      position: relative;
+    }
+
+    .route-line-wrap {
+      position: relative;
+      margin-bottom: 24px;
+      opacity: 0.7;
+    }
+
+    .route-line-svg {
+      width: 100%;
+      height: 40px;
+      display: block;
+    }
+
+    .route-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .route-card {
+      background: var(--bg-light);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--card-shadow);
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition-smooth);
+      position: relative;
+    }
+
+    .route-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(5, 18, 38, 0.08);
+    }
+
+    /* Custom Border Colors mapped to route colors from banner */
+    .route-card.route-jaipur {
+      border-bottom: 4px solid var(--accent-orange);
+    }
+    .route-card.route-manali {
+      border-bottom: 4px solid var(--accent-green);
+    }
+    .route-card.route-dharamshala {
+      border-bottom: 4px solid var(--accent-blue);
+    }
+
+    .route-card .img-wrap {
+      aspect-ratio: 16/10;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .route-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .route-card:hover .img-wrap img {
+      transform: scale(1.08);
+    }
+
+    /* Accent color tags for route labels */
+    .route-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      padding: 6px 14px;
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: white;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+    
+    .route-jaipur .route-badge { background: var(--accent-orange); }
+    .route-manali .route-badge { background: var(--accent-green); }
+    .route-dharamshala .route-badge { background: var(--accent-blue); }
+
+    .route-card-body {
+      padding: 28px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .route-tag {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    
+    .route-jaipur .route-tag { color: var(--accent-orange); }
+    .route-manali .route-tag { color: var(--accent-green); }
+    .route-dharamshala .route-tag { color: var(--accent-blue); }
+
+    .route-card h3 {
+      font-size: 24px;
+      margin-bottom: 12px;
+      color: var(--primary-navy);
+    }
+
+    .route-card p {
+      font-size: 15px;
+      color: #5b5648;
+      flex: 1;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .route-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 18px;
+      border-top: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .route-price {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .route-price span {
+      font-size: 11px;
+      color: #9CA3AF;
+      text-transform: uppercase;
+    }
+
+    .route-price b {
+      font-size: 18px;
+      color: var(--primary-navy);
+      font-weight: 700;
+    }
+
+    .route-card a.enquire {
+      font-size: 13.5px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 4px;
+      background: white;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+    }
+    
+    .route-jaipur a.enquire:hover { background: var(--accent-orange); color: white; border-color: var(--accent-orange); }
+    .route-manali a.enquire:hover { background: var(--accent-green); color: white; border-color: var(--accent-green); }
+    .route-dharamshala a.enquire:hover { background: var(--accent-blue); color: white; border-color: var(--accent-blue); }
+
+    /* ---------- Fleet Section (Tab Switcher Gallery) ---------- */
+    .fleet {
+      background: var(--bg-light);
+    }
+
+    .fleet-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+
+    .fleet-tab-btn {
+      background: white;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary-navy);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+    }
+
+    .fleet-tab-btn:hover {
+      background: var(--bg-cream);
+      transform: translateY(-1px);
+    }
+
+    .fleet-tab-btn.active {
+      background: var(--primary-navy);
+      color: white;
+      border-color: var(--primary-navy);
+      box-shadow: 0 8px 20px rgba(5, 18, 38, 0.15);
+    }
+
+    .fleet-content-wrapper {
+      min-height: 460px;
+      position: relative;
+    }
+
+    .fleet-tab-content {
+      display: none;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+      animation: fadeScale 0.5s ease forwards;
+    }
+
+    .fleet-tab-content.active {
+      display: grid;
+    }
+
+    @keyframes fadeScale {
+      from {
+        opacity: 0;
+        transform: scale(0.98) translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .fleet-photo-pane {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+      aspect-ratio: 16/10;
+    }
+
+    .fleet-photo-pane img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .fleet-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 24px 28px;
+      background: linear-gradient(0deg, rgba(5, 18, 38, 0.9) 20%, transparent);
+      color: white;
+    }
+
+    .fleet-caption b {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--accent-gold);
+      margin-bottom: 4px;
+    }
+
+    .fleet-details-pane h3 {
+      font-size: 32px;
+      margin-bottom: 16px;
+      color: var(--primary-navy);
+    }
+
+    .fleet-details-pane p {
+      color: #4B5563;
+      margin-bottom: 24px;
+      font-size: 16px;
+    }
+
+    .fleet-specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .fleet-spec-item {
+      background: white;
+      padding: 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .fleet-spec-item svg {
+      width: 20px;
+      height: 20px;
+      color: var(--accent-gold);
+      flex-shrink: 0;
+    }
+
+    .fleet-spec-item div {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .fleet-spec-item span {
+      font-size: 11px;
+      color: #9CA3AF;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .fleet-spec-item b {
+      font-size: 14px;
+      color: var(--primary-navy);
+    }
+
+    /* ---------- Onboard Experience Section ---------- */
+    .experience {
+      background: var(--primary-navy);
+      color: white;
+      padding: 100px 0;
+    }
+
+    .experience .section-head h2 {
+      color: white;
+    }
+
+    .experience .section-head p {
+      color: #BAC2CC;
+    }
+
+    .exp-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .exp-card {
+      background: var(--secondary-navy);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: var(--transition-smooth);
+    }
+
+    .exp-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      border-color: rgba(242, 169, 0, 0.3);
+    }
+
+    .exp-card .img-wrap {
+      aspect-ratio: 4/3;
+      overflow: hidden;
+    }
+
+    .exp-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .exp-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .exp-card-body {
+      padding: 24px;
+    }
+
+    .exp-card h3 {
+      font-size: 20px;
+      color: white;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .exp-card p {
+      font-size: 14px;
+      color: #BAC2CC;
+      line-height: 1.6;
+    }
+
+    /* ---------- Amenities Section ---------- */
+    .amenities {
+      background: white;
+    }
+
+    .amenities-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .amenity-card {
+      background: var(--bg-light);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      border-radius: 12px;
+      padding: 32px;
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .amenity-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--card-shadow);
+      border-color: rgba(242, 169, 0, 0.2);
+      background: white;
+    }
+
+    .amenity-icon-wrap {
+      width: 52px;
+      height: 52px;
+      background: rgba(242, 169, 0, 0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-gold);
+      transition: var(--transition-smooth);
+    }
+
+    .amenity-card:hover .amenity-icon-wrap {
+      background: var(--accent-gold);
+      color: var(--primary-navy);
+      transform: rotate(5deg);
+    }
+
+    .amenity-icon-wrap svg {
+      width: 26px;
+      height: 26px;
+      stroke-width: 1.8px;
+    }
+
+    .amenity-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary-navy);
+    }
+
+    .amenity-card p {
+      font-size: 14px;
+      color: #6B7280;
+      line-height: 1.5;
+    }
+
+    /* ---------- Why Us Section ---------- */
+    .why {
+      background: var(--bg-cream);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .why-item {
+      background: white;
+      padding: 36px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      transition: var(--transition-smooth);
+    }
+
+    .why-item:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--card-shadow);
+      border-color: rgba(242, 169, 0, 0.15);
+    }
+
+    .why-num {
+      font-family: 'Outfit', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 12px;
+    }
+
+    .why-item h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: var(--primary-navy);
+    }
+
+    .why-item p {
+      font-size: 15px;
+      color: #4B5563;
+      line-height: 1.6;
+    }
+
+    /* ---------- Accordion FAQs Section ---------- */
+    .faq-section {
+      background: white;
+    }
+
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .faq-item {
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 8px;
+      background: var(--bg-light);
+      overflow: hidden;
+      transition: var(--transition-smooth);
+    }
+
+    .faq-item.active {
+      border-color: var(--accent-gold);
+      box-shadow: var(--card-shadow);
+      background: white;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--primary-navy);
+    }
+
+    .faq-trigger span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.05);
+      font-size: 12px;
+      font-weight: bold;
+      transition: var(--transition-smooth);
+    }
+
+    .faq-item.active .faq-trigger span {
+      transform: rotate(180deg);
+      background: var(--accent-gold);
+      color: var(--primary-navy);
+    }
+
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .faq-content-inner {
+      padding: 0 24px 20px;
+      font-size: 15px;
+      color: #4B5563;
+      line-height: 1.6;
+      border-top: 1px solid rgba(0, 0, 0, 0.03);
+      padding-top: 16px;
+    }
+
+    /* ---------- Contact & Map ---------- */
+    .contact {
+      background: var(--bg-light);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--primary-navy);
+      color: white;
+      border-radius: 12px;
+      padding: 44px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 15px 35px rgba(5, 18, 38, 0.2);
+    }
+
+    .contact-card h2 {
+      color: white;
+      font-size: 32px;
+      margin-bottom: 24px;
+    }
+
+    .contact-list {
+      list-style: none;
+      font-size: 14.5px;
+      color: #BAC2CC;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-list li {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      padding-bottom: 16px;
+    }
+
+    .contact-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .contact-list .icon {
+      font-size: 20px;
+      color: var(--accent-gold);
+    }
+
+    .contact-list b {
+      color: white;
+      display: block;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .contact-btns {
+      display: flex;
+      gap: 14px;
+      margin-top: 36px;
+      flex-wrap: wrap;
+    }
+
+    .map-wrap {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      min-height: 420px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      border: 0;
+      display: block;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background: var(--primary-navy);
+      color: #8E98A8;
+      padding: 60px 0 32px;
+      border-top: 1px solid var(--glass-border);
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .footer-brand img {
+      height: 48px;
+    }
+
+    footer nav ul {
+      list-style: none;
+      display: flex;
+      gap: 24px;
+      font-size: 14px;
+    }
+
+    footer nav a {
+      color: #BAC2CC;
+    }
+
+    footer nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-bottom span {
+      display: block;
+    }
+
+    /* ---------- Floating Call-to-Actions ---------- */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 56px;
+      height: 56px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+      z-index: 90;
+      transition: var(--transition-smooth);
+      animation: floatBounce 2s infinite ease-in-out;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #20BA5A;
+      transform: scale(1.1);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+    }
+
+    .whatsapp-float svg {
+      width: 30px;
+      height: 30px;
+      fill: currentColor;
+    }
+
+    @keyframes floatBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    /* ---------- Responsive Design Media Queries ---------- */
+    @media (max-width: 991px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .hero {
+        padding-top: 110px;
+        padding-bottom: 60px;
+      }
+      .hero h1 {
+        font-size: 40px;
+      }
+      .trust-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+      .trust-item {
+        border-left: none;
+        padding-left: 0;
+      }
+      .trust-item:nth-child(even) {
+        border-left: 1px solid rgba(242, 169, 0, 0.2);
+        padding-left: 20px;
+      }
+      .route-cards {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: 0 auto;
+      }
+      .fleet-tab-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      .fleet-details-pane h3 {
+        font-size: 26px;
+      }
+      .exp-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: 0 auto;
+      }
+      .amenities-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .map-wrap, .map-wrap iframe {
+        min-height: 320px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: flex;
+      }
+      nav, .header-right .nav-cta {
+        display: none;
+      }
+      .section-head h2 {
+        font-size: 32px;
+      }
+      .amenities-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+      }
+      .trust-row {
+        grid-template-columns: 1fr;
+      }
+      .trust-item:nth-child(even) {
+        border-left: none;
+        padding-left: 0;
+      }
+      .footer-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header id="header">
+    <div class="nav-row">
+      <a href="#top" class="brand">
+        <img src="images/route_xtravels_logo_premium.png" alt="Route Xtravels logo">
+      </a>
+      <div class="header-right">
+        <nav>
+          <ul>
+            <li><a href="#routes">Routes</a></li>
+            <li><a href="#fleet">Our Fleet</a></li>
+            <li><a href="#experience">Onboard Luxury</a></li>
+            <li><a href="#amenities">Amenities</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="nav-cta" href="https://wa.me/919718417226" target="_blank" rel="noopener">WhatsApp us</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu-overlay" id="mobileMenu">
+    <ul>
+      <li><a href="#routes" onclick="toggleMobileMenu()">Routes</a></li>
+      <li><a href="#fleet" onclick="toggleMobileMenu()">Our Fleet</a></li>
+      <li><a href="#experience" onclick="toggleMobileMenu()">Onboard Luxury</a></li>
+      <li><a href="#amenities" onclick="toggleMobileMenu()">Amenities</a></li>
+      <li><a href="#faq" onclick="toggleMobileMenu()">FAQs</a></li>
+      <li><a href="#contact" onclick="toggleMobileMenu()">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary" href="https://wa.me/919718417226" target="_blank" rel="noopener" style="width: 100%;">WhatsApp Booking</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Delhi's Premium Coach Service</span>
+          <h1>Luxury Travel from Delhi to the <em>Hills</em> &amp; <em>Plains</em></h1>
+          <p>Route Xtravels operates standard-setting multi-axle Volvo coaches from Delhi to Jaipur, Manali, and Dharamshala. Enjoy safety, comfort, and professional service on every single route.</p>
+          
+          <!-- Booking Form Widget -->
+          <div class="booking-widget">
+            <div class="booking-widget-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent-gold)"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              Quick Booking Request
+            </div>
+            <form class="booking-form" onsubmit="sendBookingInquiry(event)">
+              <div class="booking-field booking-field-full">
+                <label for="fromCity">Departure City</label>
+                <select id="fromCity" disabled>
+                  <option value="Delhi">Delhi (Mundka Office)</option>
+                </select>
+              </div>
+              <div class="booking-field booking-field-full">
+                <label for="toCity">Destination</label>
+                <select id="toCity" required>
+                  <option value="" disabled selected>Select Destination</option>
+                  <option value="Jaipur">Delhi to Jaipur</option>
+                  <option value="Manali">Delhi to Manali</option>
+                  <option value="Dharamshala">Delhi to Dharamshala</option>
+                </select>
+              </div>
+              <div class="booking-field">
+                <label for="travelDate">Journey Date</label>
+                <input type="date" id="travelDate" required>
+              </div>
+              <div class="booking-field">
+                <label for="passengers">Seats</label>
+                <select id="passengers">
+                  <option value="1">1 Passenger</option>
+                  <option value="2">2 Passengers</option>
+                  <option value="3">3 Passengers</option>
+                  <option value="4">4 Passengers</option>
+                  <option value="5+">5+ Passengers</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary booking-btn">Check Availability on WhatsApp</button>
+            </form>
+          </div>
+        </div>
+        
+        <div class="hero-photo-wrapper reveal delay-2">
+          <div class="hero-photo">
+            <img src="images/bus-blue-pair-road.jpeg" alt="Two Route Xtravels coaches on the highway">
+            <div class="hero-photo-caption">On the road, every day</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <div class="trust">
+    <div class="trust-row">
+      <div class="trust-item">
+        <b>3 Signature Routes</b>
+        Jaipur · Manali · Dharamshala
+      </div>
+      <div class="trust-item">
+        <b>Multi-Axle Fleet</b>
+        Reclining &amp; sleeper options
+      </div>
+      <div class="trust-item">
+        <b>Support Desk</b>
+        8:00 AM – 8:00 PM Daily
+      </div>
+      <div class="trust-item">
+        <b>Mundka, Delhi</b>
+        Swarn Park Main Market
+      </div>
+    </div>
+  </div>
+
+  <!-- Billboard Banner Showcase -->
+  <section class="billboard-section">
+    <div class="wrap">
+      <div class="section-head section-head-center reveal">
+        <span class="eyebrow">Brand Identity</span>
+        <h2>Experience the Journey with Us</h2>
+        <p>Our official premium banner captures the essence of what we stand for: unmatched luxury, security, and memorable travel experiences on all major routes from New Delhi.</p>
+      </div>
+      
+      <div class="billboard-container reveal delay-1">
+        <div class="billboard-glow"></div>
+        <div class="billboard-img-wrap">
+          <img src="images/banner.jpeg" alt="Route X Travels Official Brand Banner" class="billboard-img">
+          <div class="billboard-overlay"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Routes -->
+  <section class="routes" id="routes">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our Daily Runs</span>
+        <h2>Three Routes Out of Delhi, Operated Daily</h2>
+        <p>Departing directly from our Mundka booking office. Timings are scheduled and optimized around seasonal demands and passenger convenience. Reach out for timings and fares.</p>
+      </div>
+
+      <div class="routes-grid-container">
+        <div class="route-line-wrap reveal">
+          <svg class="route-line-svg" viewBox="0 0 1096 40" preserveAspectRatio="none">
+            <line x1="60" y1="20" x2="1036" y2="20" stroke="#BA7517" stroke-width="1.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+            <circle cx="60" cy="20" r="6" fill="#051226"/>
+            <circle cx="548" cy="20" r="6" fill="#051226"/>
+            <circle cx="1036" cy="20" r="6" fill="#051226"/>
+          </svg>
+        </div>
+
+        <div class="route-cards">
+          <!-- Route Jaipur -->
+          <div class="route-card route-jaipur reveal">
+            <div class="img-wrap">
+              <span class="route-badge">Jaipur Run</span>
+              <img src="images/bus-white-exterior.jpeg" alt="Coach for the Delhi to Jaipur route">
+            </div>
+            <div class="route-card-body">
+              <div class="route-tag">Delhi → Jaipur</div>
+              <h3>The Pink City run</h3>
+              <p>A comfortable daytime or overnight journey down to Jaipur. A regular favorite for weekend getaways, business trips, and family visits.</p>
+              <div class="route-card-footer">
+                <div class="route-price">
+                  <span>Starts from</span>
+                  <b>₹699*</b>
+                </div>
+                <a class="enquire" href="https://wa.me/919718417226?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Delhi%20to%20Jaipur%20bus%20schedule%20and%20fares." target="_blank" rel="noopener">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Route Manali -->
+          <div class="route-card route-manali reveal delay-1">
+            <div class="img-wrap">
+              <span class="route-badge">Hill Special</span>
+              <img src="images/bus-blue-exterior.jpeg" alt="Coach for the Delhi to Manali route">
+            </div>
+            <div class="route-card-body">
+              <div class="route-tag">Delhi → Manali</div>
+              <h3>Overnight to the Mountains</h3>
+              <p>Our highly-demanded hill route. Offers both AC sleeper and luxury reclining seating configurations for a peaceful overnight journey.</p>
+              <div class="route-card-footer">
+                <div class="route-price">
+                  <span>Starts from</span>
+                  <b>₹1,299*</b>
+                </div>
+                <a class="enquire" href="https://wa.me/919718417226?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Delhi%20to%20Manali%20bus%20schedule%20and%20fares." target="_blank" rel="noopener">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Route Dharamshala -->
+          <div class="route-card route-dharamshala reveal delay-2">
+            <div class="img-wrap">
+              <span class="route-badge">Kangra Valley</span>
+              <img src="images/bus-orange-doubledecker.jpeg" alt="Coach for the Delhi to Dharamshala route">
+            </div>
+            <div class="route-card-body">
+              <div class="route-tag">Delhi → Dharamshala</div>
+              <h3>Into the Kangra Hills</h3>
+              <p>A relaxing overnight climb up to Dharamshala. Perfect timings designed for you to wake up to the refreshing breeze of the hills.</p>
+              <div class="route-card-footer">
+                <div class="route-price">
+                  <span>Starts from</span>
+                  <b>₹1,199*</b>
+                </div>
+                <a class="enquire" href="https://wa.me/919718417226?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Delhi%20to%20Dharamshala%20bus%20schedule%20and%20fares." target="_blank" rel="noopener">Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fleet Showcase Section (Tabbed Gallery) -->
+  <section class="fleet" id="fleet">
+    <div class="wrap">
+      <div class="section-head section-head-center reveal">
+        <span class="eyebrow">Our Modern Fleet</span>
+        <h2>Luxury Coaches Built For Long Distances</h2>
+        <p>We maintain our multi-axle coaches to the highest safety and cleanliness standards. Explore the coach types available for your route.</p>
+      </div>
+
+      <div class="fleet-tabs reveal">
+        <button class="fleet-tab-btn active" onclick="switchFleetTab('seater')">Multi-Axle Seater</button>
+        <button class="fleet-tab-btn" onclick="switchFleetTab('executive')">Executive Coach</button>
+        <button class="fleet-tab-btn" onclick="switchFleetTab('doubledecker')">Double-Decker Sleeper</button>
+      </div>
+
+      <div class="fleet-content-wrapper reveal delay-1">
+        <!-- Tab Content 1 -->
+        <div id="seater" class="fleet-tab-content active">
+          <div class="fleet-photo-pane">
+            <img src="images/bus-white-exterior.jpeg" alt="White multi-axle coach exterior">
+            <div class="fleet-caption">
+              <b>Premium Seater</b>
+              Spacious seating configuration for long highway runs
+            </div>
+          </div>
+          <div class="fleet-details-pane">
+            <h3>Standard Seater Coach</h3>
+            <p>Our standard multi-axle Volvo bus is the backbone of our routes, featuring specialized shock-absorption systems and comfortable layouts ideal for highways.</p>
+            <div class="fleet-specs-grid">
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                <div>
+                  <span>Capacity</span>
+                  <b>45 Seats</b>
+                </div>
+              </div>
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <div>
+                  <span>Suspension</span>
+                  <b>Air Suspension</b>
+                </div>
+              </div>
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                <div>
+                  <span>Seat Type</span>
+                  <b>Pushback Recliner</b>
+                </div>
+              </div>
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                <div>
+                  <span>Air Conditioning</span>
+                  <b>Climate Control</b>
+                </div>
+              </div>
+            </div>
+            <a href="https://wa.me/919718417226?text=Hi%2C%20I%20want%20to%20book%20the%20Multi-Axle%20Seater%20bus." target="_blank" rel="noopener" class="btn btn-dark">Enquire About Seater</a>
+          </div>
+        </div>
+
+        <!-- Tab Content 2 -->
+        <div id="executive" class="fleet-tab-content">
+          <div class="fleet-photo-pane">
+            <img src="images/bus-blue-exterior.jpeg" alt="Blue Executive Coach">
+            <div class="fleet-caption">
+              <b>Executive Coach</b>
+              Extra legroom and comfort options for daytime runs
+            </div>
+          </div>
+          <div class="fleet-details-pane">
+            <h3>Executive Premium Coach</h3>
+            <p>Built for the selective traveler. Reconfigured passenger cabin with optimized seat pitch, footrests, and premium interior upholstery to make long trips fly by.</p>
+            <div class="fleet-specs-grid">
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                <div>
+                  <span>Capacity</span>
+                  <b>36 Seats</b>
+                </div>
+              </div>
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <div>
+                  <span>Safety</span>
+                  <b>ABS &amp; ESP Systems</b>
+                </div>
+              </div>
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                <div>
+                  <span>Comfort</span>
+                  <b>Calf Support</b>
+                </div>
+              </div>
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                <div>
+                  <span>Charging</span>
+                  <b>Individual USB Ports</b>
+                </div>
+              </div>
+            </div>
+            <a href="https://wa.me/919718417226?text=Hi%2C%20I%20want%20to%20book%20the%20Executive%20Coach." target="_blank" rel="noopener" class="btn btn-dark">Enquire About Executive</a>
+          </div>
+        </div>
+
+        <!-- Tab Content 3 -->
+        <div id="doubledecker" class="fleet-tab-content">
+          <div class="fleet-photo-pane">
+            <img src="images/bus-orange-doubledecker.jpeg" alt="Orange Double-Decker Sleeper Coach">
+            <div class="fleet-caption">
+              <b>Double-Decker</b>
+              High capability double deck layout with lower/upper cabins
+            </div>
+          </div>
+          <div class="fleet-details-pane">
+            <h3>Sleeper Double-Decker</h3>
+            <p>Our premium double-decker coaches run night services. The lower deck houses high-comfort seating, while the upper deck offers private sleeper berths for deep rest.</p>
+            <div class="fleet-specs-grid">
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                <div>
+                  <span>Berths</span>
+                  <b>30 Sleepers + 15 Seats</b>
+                </div>
+              </div>
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <div>
+                  <span>Amenities</span>
+                  <b>Pillow &amp; Blanket</b>
+                </div>
+              </div>
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                <div>
+                  <span>Layout</span>
+                  <b>Dual Deck Comfort</b>
+                </div>
+              </div>
+              <div class="fleet-spec-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                <div>
+                  <span>Privacy</span>
+                  <b>Berth Curtains</b>
+                </div>
+              </div>
+            </div>
+            <a href="https://wa.me/919718417226?text=Hi%2C%20I%20want%20to%20book%20the%20Double-Decker%20Sleeper." target="_blank" rel="noopener" class="btn btn-dark">Enquire About Double-Decker</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Onboard Luxury Experience -->
+  <section class="experience" id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Luxury Onboard</span>
+        <h2>What The Ride Actually Feels Like</h2>
+        <p>We prioritize passenger comfort, especially on long, overnight mountain routes. Discover what features make our coaches feel like first-class cabins.</p>
+      </div>
+
+      <div class="exp-grid">
+        <!-- Card 1 -->
+        <div class="exp-card reveal">
+          <div class="img-wrap">
+            <img src="images/interior-leather-seats.jpeg" alt="Leather reclining seats with leg rests">
+          </div>
+          <div class="exp-card-body">
+            <h3>Premium Reclining Seats</h3>
+            <p>Padded leather upholstery with robust multi-angle pushback. Complete with footrests and generous legroom so you can stay fully rested throughout the trip.</p>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="exp-card reveal delay-1">
+          <div class="img-wrap">
+            <img src="images/interior-sleeper-purple.jpeg" alt="Cozy purple sleeper cabins with curtains">
+          </div>
+          <div class="exp-card-body">
+            <h3>Sleeper Cabins</h3>
+            <p>Private cabins featuring plush mattresses, pillows, blankets, and window curtains. Designed for overnight travel to the hills, enabling complete comfort.</p>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="exp-card reveal delay-2">
+          <div class="img-wrap">
+            <img src="images/interior-blue-led.jpeg" alt="Sleek bus interior showing ambient blue LED lights">
+          </div>
+          <div class="exp-card-body">
+            <h3>LED Ambient Lighting</h3>
+            <p>Soft, custom blue LED lighting that creates a relaxing cabin atmosphere. Curtained windows protect your sleep while matching the clean, red carpet aisle.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Amenities Grid -->
+  <section class="amenities" id="amenities">
+    <div class="wrap">
+      <div class="section-head section-head-center reveal">
+        <span class="eyebrow">Travel Conveniences</span>
+        <h2>Amenities That Redefine Luxury Bus Travel</h2>
+        <p>Enjoy our high-end onboard amenities selected carefully to deliver convenience, luxury, and reliability for every passenger.</p>
+      </div>
+
+      <div class="amenities-grid">
+        <!-- Amenity 1 -->
+        <div class="amenity-card reveal">
+          <div class="amenity-icon-wrap">
+            <!-- Volvo Bus Icon -->
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4M8 17H4m0 0l4-4m-4 4l4 4M12 12h8" />
+            </svg>
+          </div>
+          <h3>Luxury Volvo Fleet</h3>
+          <p>Multi-axle Volvo coaches equipped with standard air suspension systems for an exceptionally smooth, quiet highway ride.</p>
+        </div>
+
+        <!-- Amenity 2 -->
+        <div class="amenity-card reveal delay-1">
+          <div class="amenity-icon-wrap">
+            <!-- AC Climate Icon -->
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m9-9H3m12-6L9 15M9 9l6 6" />
+            </svg>
+          </div>
+          <h3>Climate Controlled Coach</h3>
+          <p>Highly responsive air conditioning that maintains optimal temperatures, adapting instantly to changes in local weather.</p>
+        </div>
+
+        <!-- Amenity 3 -->
+        <div class="amenity-card reveal delay-2">
+          <div class="amenity-icon-wrap">
+            <!-- WiFi Icon -->
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8.24 14.76a6 6 0 018.52 0m-11.36-2.84a10 10 0 0114.2 0M2.6 9.08a16 16 0 0118.8 0" />
+            </svg>
+          </div>
+          <h3>Complimentary Wi-Fi</h3>
+          <p>Stay connected on the road. Check emails, stream music, or catch up with work via our fast onboard Wi-Fi network.</p>
+        </div>
+
+        <!-- Amenity 4 -->
+        <div class="amenity-card reveal">
+          <div class="amenity-icon-wrap">
+            <!-- Charger Icon -->
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3>Mobile Charging Points</h3>
+          <p>Dedicated charging ports located at every seat and sleeper berth, ensuring your devices remain powered throughout the run.</p>
+        </div>
+
+        <!-- Amenity 5 -->
+        <div class="amenity-card reveal delay-1">
+          <div class="amenity-icon-wrap">
+            <!-- Water Bottle Icon -->
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+            </svg>
+          </div>
+          <h3>Mineral Water Bottles</h3>
+          <p>Stay hydrated during the journey. Clean, premium brand bottled water is provided complimentary to every passenger upon boarding.</p>
+        </div>
+
+        <!-- Amenity 6 -->
+        <div class="amenity-card reveal delay-2">
+          <div class="amenity-icon-wrap">
+            <!-- Shield Icon -->
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3>Safe &amp; Reliable</h3>
+          <p>Your safety is paramount. All trips are handled by highly trained drivers holding years of experience on long highways and steep hill roads.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Route Xtravels -->
+  <section class="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our Philosophy</span>
+        <h2>Book Directly, Travel Privately</h2>
+        <p>We are a dedicated Delhi-based bus operator. Unlike marketplace platforms, we manage all bookings directly and execute journeys on our own fleet.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-item reveal">
+          <div class="why-num">01 / Direct Bookings</div>
+          <h3>Talk Directly to Our Team</h3>
+          <p>No intermediaries, travel agents, or online marketplaces. Every reservation and inquiry is answered directly by staff in our Mundka, Delhi office.</p>
+        </div>
+        <div class="why-item reveal delay-1">
+          <div class="why-num">02 / Verified Crew</div>
+          <h3>Drivers Who Master the Hills</h3>
+          <p>Navigating roads to Manali and Dharamshala demands experience. Our drivers specialize specifically in mountain terrain and extreme road conditions.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-num">03 / Focused Quality</div>
+          <h3>Only Three Routes, Done Right</h3>
+          <p>We focus on doing Jaipur, Manali, and Dharamshala routes exceptionally well rather than expanding thin across countless other cities.</p>
+        </div>
+        <div class="why-item reveal delay-1">
+          <div class="why-num">04 / Transparent Support</div>
+          <h3>8:00 AM – 8:00 PM Desk</h3>
+          <p>Call or message us during standard office hours. Get real-time updates, clear pricing, and reliable seat confirmations instantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Accordion FAQs -->
+  <section class="faq-section" id="faq">
+    <div class="wrap">
+      <div class="section-head section-head-center reveal">
+        <span class="eyebrow">Got Questions?</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about baggage guidelines, booking cancellations, and boarding details at Mundka.</p>
+      </div>
+
+      <div class="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            What is the baggage limit allowed per passenger?
+            <span>▼</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Each passenger can carry up to 20kg of personal luggage, which can be stored securely in the coach's lower baggage hold. Hand luggage is allowed inside the cabin as long as it fits safely in the overhead racks.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            Where exactly is the boarding point in New Delhi?
+            <span>▼</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Our primary boarding point and main booking office is located at Swarn Park Main Market, Mundka, New Delhi 110041 (near Mundka Metro Station). Detailed boarding instructions will be sent via WhatsApp upon ticket confirmation.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            How do I cancel or reschedule my ticket?
+            <span>▼</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Cancellations or reschedule requests must be made by calling our office desk at least 12 hours before the scheduled departure. Refund policies depend on the route and booking type.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            Are there charging ports in sleeper berths?
+            <span>▼</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Yes, all private single and double sleeper cabins are equipped with standard individual mobile charging ports, cabin lighting, curtains, and clean blankets for a cozy sleep.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Map Section -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div>
+            <span class="eyebrow" style="color:var(--accent-gold)">Reserve Your Seats</span>
+            <h2>Get In Touch</h2>
+            <ul class="contact-list">
+              <li>
+                <span class="icon">📍</span>
+                <div>
+                  <b>Office Address</b>
+                  Swarn Park, Main Market, Mundka, New Delhi 110041
+                </div>
+              </li>
+              <li>
+                <span class="icon">📞</span>
+                <div>
+                  <b>Phone Number</b>
+                  97184 17226
+                </div>
+              </li>
+              <li>
+                <span class="icon">🕒</span>
+                <div>
+                  <b>Booking Hours</b>
+                  8:00 AM – 8:00 PM, All Days
+                </div>
+              </li>
+              <li>
+                <span class="icon">✉️</span>
+                <div>
+                  <b>Email Address</b>
+                  routextravels07@gmail.com
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="contact-btns">
+            <a class="btn btn-primary" href="tel:9718417226">Call Office</a>
+            <a class="btn btn-ghost" href="https://wa.me/919718417226" target="_blank" rel="noopener">WhatsApp Chat</a>
+            <a class="btn btn-ghost" href="mailto:routextravels07@gmail.com">Email Office</a>
+          </div>
+        </div>
+
+        <!-- Google Map Wrap -->
+        <div class="map-wrap reveal delay-1">
+          <iframe
+            src="https://www.google.com/maps?q=Swarn+Park+Main+Market+Mundka+New+Delhi+110041&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Route Xtravels office location map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-row">
+        <div class="footer-brand">
+          <img src="images/route_xtravels_logo_premium.png" alt="Route Xtravels logo">
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#routes">Routes</a></li>
+            <li><a href="#fleet">Our Fleet</a></li>
+            <li><a href="#experience">Luxury Onboard</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Route Xtravels. All rights reserved. Swarn Park, Mundka, New Delhi.</span>
+        <span>Delhi → Jaipur · Delhi → Manali · Delhi → Dharamshala</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action -->
+  <a href="https://wa.me/919718417226" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Book on WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.705 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Redesign Core JS -->
+  <script>
+    // 1. Sticky Header Scroll Effect
+    window.addEventListener('scroll', function() {
+      const header = document.getElementById('header');
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    // 2. Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuToggle.addEventListener('click', function() {
+      mobileMenu.classList.toggle('active');
+      
+      // Animate the hamburger button
+      const spans = menuToggle.querySelectorAll('span');
+      if (mobileMenu.classList.contains('active')) {
+        spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+        spans[1].style.opacity = '0';
+        spans[2].style.transform = 'rotate(-45deg) translate(7px, -7px)';
+      } else {
+        spans[0].style.transform = 'none';
+        spans[1].style.opacity = '1';
+        spans[2].style.transform = 'none';
+      }
+    });
+
+    function toggleMobileMenu() {
+      mobileMenu.classList.remove('active');
+      const spans = menuToggle.querySelectorAll('span');
+      spans[0].style.transform = 'none';
+      spans[1].style.opacity = '1';
+      spans[2].style.transform = 'none';
+    }
+
+    // 3. Dynamic Quick Booking Link Formatting
+    function sendBookingInquiry(event) {
+      event.preventDefault();
+      const destination = document.getElementById('toCity').value;
+      const travelDate = document.getElementById('travelDate').value;
+      const passengersCount = document.getElementById('passengers').value;
+
+      if (!destination || !travelDate) {
+        alert('Please fill out all booking fields.');
+        return;
+      }
+
+      // Format Date nicely for display (e.g. DD-MM-YYYY)
+      const dateParts = travelDate.split('-');
+      const formattedDate = dateParts[2] + '/' + dateParts[1] + '/' + dateParts[0];
+
+      // Format message template
+      const baseMessage = `Hi Route X Travels, I would like to book a trip from Delhi to ${destination}.\n\n📅 Date: ${formattedDate}\n👥 Seats: ${passengersCount}\n\nPlease check availability and share fares. Thank you!`;
+      
+      // WhatsApp API Link construction
+      const whatsappNumber = "919718417226";
+      const encodedMsg = encodeURIComponent(baseMessage);
+      const bookingUrl = `https://wa.me/${whatsappNumber}?text=${encodedMsg}`;
+
+      // Open in new tab
+      window.open(bookingUrl, '_blank');
+    }
+
+    // 4. Interactive Fleet Tab Gallery
+    function switchFleetTab(tabId) {
+      // Deactivate all tabs
+      const tabs = document.querySelectorAll('.fleet-tab-content');
+      tabs.forEach(tab => tab.classList.remove('active'));
+
+      const buttons = document.querySelectorAll('.fleet-tab-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+
+      // Activate selected tab content & button
+      document.getElementById(tabId).classList.add('active');
+      
+      // Find matching button to activate
+      event.currentTarget.classList.add('active');
+    }
+
+    // 5. Accordion FAQs Dropdowns
+    function toggleFaq(button) {
+      const item = button.parentElement;
+      const content = button.nextElementSibling;
+      const isActive = item.classList.contains('active');
+
+      // Close all other FAQs
+      const allItems = document.querySelectorAll('.faq-item');
+      allItems.forEach(i => {
+        i.classList.remove('active');
+        i.querySelector('.faq-content').style.maxHeight = null;
+      });
+
+      // Toggle current FAQ
+      if (!isActive) {
+        item.classList.add('active');
+        content.style.maxHeight = content.scrollHeight + "px";
+      }
+    }
+
+    // 6. Scroll Reveal Observer
+    document.addEventListener("DOMContentLoaded", function() {
+      const revealElements = document.querySelectorAll('.reveal');
+      
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target); // Stop observing once revealed
+          }
+        });
+      }, {
+        threshold: 0.15,
+        rootMargin: "0px 0px -50px 0px"
+      });
+
+      revealElements.forEach(el => observer.observe(el));
+      
+      // Set min date for date picker to today
+      const today = new Date().toISOString().split('T')[0];
+      document.getElementById('travelDate').setAttribute('min', today);
+    });
+  </script>
+</body>
+</html>
